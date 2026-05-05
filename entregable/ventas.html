@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ventas - Nova Salud</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="cargarVentas()">
+
+<header>
+  <h1>Botica Nova Salud</h1>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="inventario.html">Inventario</a>
+    <a href="ventas.html">Ventas</a>
+  </nav>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Registrar Venta</h2>
+
+    <section class="card titulo-con-imagen">
+        <img src="img/ventas.png" class="imagen-seccion" alt="Ventas">
+        <div>
+          <h2>Registro de Ventas</h2>
+          <p>Registra la atención de clientes y controla las ventas realizadas.</p>
+        </div>
+      </section>
+
+    <input type="text" id="cliente" placeholder="Nombre del cliente">
+
+    <select id="productoVenta"></select>
+
+    <button onclick="venderProducto()">Registrar Venta</button>
+  </section>
+
+  <section class="card">
+    <h2>Historial de Ventas</h2>
+
+    <h3>Total vendido: S/ <span id="totalVentas">0.00</span></h3>
+
+    <ul id="listaVentas"></ul>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

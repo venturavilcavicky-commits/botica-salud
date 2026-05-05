@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inventario - Nova Salud</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="mostrarProductos()">
+
+<header>
+  <h1>💊 Botica Nova Salud</h1>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="inventario.html">Inventario</a>
+    <a href="ventas.html">Ventas</a>
+  </nav>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Registrar Producto</h2>
+
+    <input type="text" id="nombre" placeholder="Nombre del producto">
+    <input type="text" id="categoria" placeholder="Categoría">
+    <input type="number" id="precio" placeholder="Precio">
+    <input type="number" id="stock" placeholder="Stock">
+    <input type="date" id="vencimiento">
+
+    <button onclick="agregarProducto()">Guardar Producto</button>
+  </section>
+
+  <section class="card">
+    <h2>Inventario de Productos</h2>
+
+    <section class="card titulo-con-imagen">
+        <img src="img/inventario.png" class="imagen-seccion" alt="Inventario">
+        <div>
+          <h2>Inventario de Productos</h2>
+          <p>Administra los medicamentos, precios, stock y vencimientos.</p>
+        </div>
+      </section>
+
+    <input type="text" id="buscar" placeholder="Buscar producto..." onkeyup="mostrarProductos()">
+
+    <table>
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Categoría</th>
+          <th>Precio</th>
+          <th>Stock</th>
+          <th>Vencimiento</th>
+          <th>Estado</th>
+          <th>Acción</th>
+        </tr>
+      </thead>
+      <tbody id="tablaProductos"></tbody>
+    </table>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
